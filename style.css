@@ -215,3 +215,119 @@ h1 { font: 700 clamp(46px, 6vw, 78px)/1.08 var(--display); letter-spacing: -.065
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* Clevo visual */
+.visual--clevo {
+  background: #e5eadc;
+  color: #385b43;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.clevo-symbol {
+  width: 145px;
+  height: 145px;
+  border: 1px solid rgba(56, 91, 67, 0.35);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-size: 5rem;
+}
+
+.clevo-circle {
+  font-size: 6rem;
+  line-height: 1;
+}
+
+.clevo-leaf {
+  position: absolute;
+  font-size: 3rem;
+  background: #e5eadc;
+  padding: 5px;
+  transform: rotate(-25deg);
+}
+
+/* Personal portfolio visual */
+.visual--portfolio {
+  background: #e9e4d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-window {
+  width: 72%;
+  max-width: 290px;
+  background: #f8f6ef;
+  border: 1px solid rgba(43, 58, 46, 0.2);
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(35, 48, 37, 0.12);
+  transform: rotate(-5deg);
+}
+
+.portfolio-window__dots {
+  display: flex;
+  gap: 5px;
+  padding: 11px;
+  border-bottom: 1px solid #e3dfd5;
+}
+
+.portfolio-window__dots i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #9b9e87;
+}
+
+.portfolio-window__content {
+  padding: 20px;
+}
+
+.portfolio-line {
+  display: block;
+  width: 85%;
+  height: 7px;
+  margin-bottom: 9px;
+  border-radius: 5px;
+  background: #c4c9b6;
+}
+
+.portfolio-line--short {
+  width: 35%;
+  height: 12px;
+  background: #526d52;
+}
+
+.portfolio-line--medium {
+  width: 60%;
+}
+
+.portfolio-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7px;
+  margin-top: 18px;
+}
+
+.portfolio-mini-grid i {
+  height: 43px;
+  border-radius: 4px;
+  background: #dce2d3;
+}
+
+.portfolio-mini-grid i:nth-child(2) {
+  background: #b8c5a9;
+}
+
+.portfolio-mini-grid i:nth-child(3) {
+  background: #d6cbb6;
+}
+
