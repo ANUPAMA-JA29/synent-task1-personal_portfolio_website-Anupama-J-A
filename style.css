@@ -352,7 +352,7 @@ h1 { font: 700 clamp(46px, 6vw, 78px)/1.08 var(--display); letter-spacing: -.065
 .hero-profile:hover .hero-profile__image {
   transform: scale(1.06);
 }
-
+*/
 /* GALLERY SECTION */
 
 .gallery-grid {
