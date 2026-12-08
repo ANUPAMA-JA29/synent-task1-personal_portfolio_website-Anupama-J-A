@@ -352,7 +352,7 @@ h1 { font: 700 clamp(46px, 6vw, 78px)/1.08 var(--display); letter-spacing: -.065
 .hero-profile:hover .hero-profile__image {
   transform: scale(1.06);
 }
-*/
+
 /* GALLERY SECTION */
 
 .gallery-grid {
@@ -481,3 +481,128 @@ h1 { font: 700 clamp(46px, 6vw, 78px)/1.08 var(--display); letter-spacing: -.065
   }
 }
 
+
+/* Personal portfolio visual *//*
+.visual--portfolio {
+  background: #e9e4d9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-window {
+  width: 72%;
+  max-width: 290px;
+  background: #f8f6ef;
+  border: 1px solid rgba(43, 58, 46, 0.2);
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(35, 48, 37, 0.12);
+  transform: rotate(-5deg);
+}
+
+.portfolio-window__dots {
+  display: flex;
+  gap: 5px;
+  padding: 11px;
+  border-bottom: 1px solid #e3dfd5;
+}
+
+.portfolio-window__dots i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #9b9e87;
+}
+
+.portfolio-window__content {
+  padding: 20px;
+}
+
+.portfolio-line {
+  display: block;
+  width: 85%;
+  height: 7px;
+  margin-bottom: 9px;
+  border-radius: 5px;
+  background: #c4c9b6;
+}
+
+.portfolio-line--short {
+  width: 35%;
+  height: 12px;
+  background: #526d52;
+}
+
+.portfolio-line--medium {
+  width: 60%;
+}
+
+.portfolio-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7px;
+  margin-top: 18px;
+}
+
+.portfolio-mini-grid i {
+  height: 43px;
+  border-radius: 4px;
+  background: #dce2d3;
+}
+
+.portfolio-mini-grid i:nth-child(2) {
+  background: #b8c5a9;
+}
+
+.portfolio-mini-grid i:nth-child(3) {
+  background: #d6cbb6;
+}
+
+
+/* HERO PROFILE IMAGE - UPDATED */
+/*
+.hero-profile {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid #526d52;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 2;
+  margin-bottom: 0;
+  box-shadow: 0 8px 25px rgba(43, 58, 46, 0.12);
+}
+
+.hero-profile__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.hero-profile:hover .hero-profile__image {
+  transform: scale(1.06);
+}
+
+
+/* RESPONSIVE PROFILE IMAGE */
+
+@media (max-width: 768px) {
+  .hero-profile {
+    width: 185px;
+    height: 185px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-profile {
+    width: 155px;
+    height: 155px;
+  }
+}
